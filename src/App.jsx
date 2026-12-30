@@ -14,7 +14,7 @@ const profile = {
   name: "Gowtham",
   department: "AIDS",
   year: 2,
-  mobile: 9345568897,
+  mobile: "0000000000",
   address: "xxxx",
   profileImage: reactLogo,
 };
